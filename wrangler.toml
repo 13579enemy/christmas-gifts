@@ -1,4 +1,4 @@
-name = "christmas-friends"
+name = "christmas-gifts"
 main = "src/worker.js"
 compatibility_date = "2026-12-01"
 [assets]
